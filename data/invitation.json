@@ -1,0 +1,74 @@
+{
+    "language": "en",
+    "theme": {
+        "primary": "#9a7040",
+        "secondary": "#c99c68",
+        "dark": "#59432f",
+        "background": "#fbf5eb",
+        "cream": "#fffaf2",
+        "peach": "#f4e2d5"
+    },
+    "hero": {
+        "label": "OUR LITTLE BUNDLE OF JOY",
+        "title": "A Little Smile, A Lot of Love!",
+        "subtitle": "Our happiness is growing with every little smile.",
+        "babyName": "Our Little Prince",
+        "image": "assets/images/baby.jpg",
+        "scrollText": "SCROLL TO EXPLORE"
+    },
+    "baby": {
+        "sectionLabel": "OUR LITTLE WORLD",
+        "heading": "A Bundle of Joy",
+        "description": "A tiny little hand, a cute little smile, and endless happiness! Our little one has filled our lives with love, joy and beautiful memories."
+    },
+    "invitation": {
+        "sectionLabel": "WITH LOVE FROM OUR FAMILY",
+        "heading": "You Are Invited!",
+        "message": "We are happy to invite you to celebrate a very special day in our little one's life. Join us for our baby's Vuyala Ceremony. Come, share our happiness and bless our little one with your love and good wishes.",
+        "parents": "Proud Parents",
+        "fatherName": "Naresh Babu",
+        "motherName": "Lakshmi Vani"
+    },
+    "event": {
+        "sectionLabel": "SAVE THE DATE",
+        "heading": "The Big Day",
+        "date": "2026-12-12",
+        "time": "10:30 AM",
+        "venue": "At our home",
+        "address": "Tholeru, Andhra Pradesh"
+    },
+    "countdown": {
+        "enabled": true,
+        "heading": "The Big Day Is Coming!"
+    },
+    "gallery": {
+        "enabled": true,
+        "sectionLabel": "LITTLE MOMENTS",
+        "heading": "Our Little Memories",
+        "images": [
+            "assets/images/gallery-1.jpg",
+            "assets/images/gallery-2.jpg",
+            "assets/images/gallery-3.jpg",
+            "assets/images/gallery-4.jpg"
+        ]
+    },
+    "venue": {
+        "enabled": true,
+        "sectionLabel": "JOIN US",
+        "heading": "Where We Celebrate",
+        "name": "At our home",
+        "address": "Tholeru, Andhra Pradesh",
+        "mapUrl": "https://maps.app.goo.gl/p58Na44bysWYcpgp8",
+        "buttonText": "OPEN IN GOOGLE MAPS"
+    },
+    "footer": {
+        "heading": "Your Presence Means a Lot to Us ❤️",
+        "message": "We would be happy to have you with us on this special day.",
+        "familyName": "With Love, Naresh Babu & Lakshmi Vani",
+        "copyright": "Made with Love"
+    },
+    "contact": {
+        "whatsappNumber": "",
+        "whatsappMessage": "Hello, I would like to know more about the Vuyala Ceremony."
+    }
+}

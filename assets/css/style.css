@@ -1,0 +1,873 @@
+
+/* =========================================
+   VUYALA CEREMONY - MAIN STYLESHEET
+   Mobile First Responsive Design
+========================================= */
+
+/* 1. ROOT VARIABLES */
+
+:root {
+    --color-primary: #9a7040;
+    --color-secondary: #c99c68;
+    --color-dark: #59432f;
+    --color-text: #75624e;
+    --color-background: #fbf5eb;
+    --color-cream: #fffaf2;
+    --color-peach: #f4e2d5;
+    --color-gold: #d6b477;
+
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'DM Sans', sans-serif;
+
+    --container-width: 1100px;
+    --section-spacing: 65px;
+}
+
+/* 2. RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 75px;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--color-background);
+    color: var(--color-text);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+/* 3. COMMON COMPONENTS */
+
+.section {
+    padding: var(--section-spacing) 16px;
+}
+
+.section-container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+}
+
+.section-label {
+    color: var(--color-secondary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.section-title {
+    font-family: var(--font-heading);
+    font-size: clamp(27px, 7vw, 42px);
+    font-weight: 500;
+    color: var(--color-dark);
+    text-align: center;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.section-description {
+    font-size: 14px;
+    line-height: 1.8;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* 4. HERO SECTION */
+
+.hero-section {
+    min-height: 100svh;
+    padding: 55px 20px 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(214, 180, 119, 0.17),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at bottom right,
+            rgba(244, 226, 213, 0.8),
+            transparent 40%
+        ),
+        var(--color-background);
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 620px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-label {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: var(--color-primary);
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.hero-title {
+    font-family: var(--font-heading);
+    color: var(--color-dark);
+    font-size: clamp(28px, 4vw, 42px);
+    line-height: 1.15;
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+
+.hero-subtitle {
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 440px;
+    margin: 0 auto 25px;
+}
+
+.hero-image-wrapper {
+    width: min(76%, 340px);
+    margin: 0 auto 24px;
+    position: relative;
+}
+
+.hero-image {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 180px 180px 20px 20px;
+    border: 5px solid var(--color-cream);
+    box-shadow: 0 15px 40px rgba(89, 67, 47, 0.12);
+}
+
+.hero-baby-name {
+    font-family: var(--font-heading);
+    color: var(--color-primary);
+    font-size: clamp(32px, 9vw, 52px);
+    margin-bottom: 15px;
+}
+
+.hero-scroll {
+    display: inline-block;
+    color: var(--color-primary);
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 25px;
+}
+
+/* 5. BABY INTRODUCTION */
+
+.baby-section {
+    background-color: var(--color-cream);
+    text-align: center;
+}
+
+.baby-name {
+    font-family: var(--font-heading);
+    font-size: clamp(32px, 8vw, 48px);
+    color: var(--color-primary);
+    margin: 15px 0;
+}
+
+.baby-description {
+    max-width: 550px;
+    margin: auto;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* 6. INVITATION MESSAGE */
+
+.invitation-section {
+    background-color: var(--color-background);
+}
+
+.invitation-card {
+    max-width: 680px;
+    margin: 30px auto 0;
+    padding: 35px 22px;
+    border: 1px solid rgba(201, 156, 104, 0.5);
+    border-radius: 12px;
+    background-color: var(--color-cream);
+    text-align: center;
+}
+
+.invitation-message {
+    font-family: var(--font-heading);
+    color: var(--color-dark);
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+/* 7. EVENT DETAILS */
+
+.event-section {
+    background-color: var(--color-peach);
+}
+
+.event-card {
+    max-width: 520px;
+    margin: 30px auto 0;
+    padding: 28px 20px;
+    border-radius: 15px;
+    background-color: var(--color-cream);
+    box-shadow: 0 10px 30px rgba(89, 67, 47, 0.07);
+    text-align: center;
+}
+
+.event-item {
+    padding: 16px 0;
+    border-bottom: 1px solid rgba(201, 156, 104, 0.25);
+}
+
+.event-item:last-child {
+    border-bottom: none;
+}
+
+.event-item h3 {
+    font-family: var(--font-heading);
+    font-size: 20px;
+    color: var(--color-primary);
+    margin-bottom: 8px;
+}
+
+.event-item p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* 8. COUNTDOWN */
+
+.countdown-section {
+    text-align: center;
+    background:
+        radial-gradient(circle at center,
+            rgba(214, 180, 119, 0.12),
+            transparent 65%),
+        var(--color-background);
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 38px;
+}
+
+.countdown-box {
+    width: 105px;
+    min-height: 115px;
+    padding: 18px 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: var(--color-cream);
+    border: 1px solid rgba(214, 180, 119, 0.55);
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(89, 67, 47, 0.06);
+}
+
+.countdown-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 55px;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--color-primary);
+
+    font-variant-numeric: lining-nums tabular-nums;
+    letter-spacing: 1px;
+}
+
+.countdown-label {
+    display: block;
+    margin-top: 12px;
+    font-family: var(--font-body);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--color-secondary);
+}
+
+/* 9. GALLERY */
+
+.gallery-section {
+    background-color: var(--color-background);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: var(--color-peach);
+}
+
+.gallery-item img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+/* 10. VENUE */
+
+.venue-section {
+    background-color: var(--color-cream);
+    text-align: center;
+}
+
+.venue-name {
+    font-family: var(--font-heading);
+    color: var(--color-primary);
+    font-size: 25px;
+    margin: 20px 0 10px;
+}
+
+.venue-address {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.map-button,
+.whatsapp-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    min-height: 46px;
+    padding: 12px 24px;
+    margin-top: 20px;
+    border-radius: 30px;
+    background-color: var(--color-primary);
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.map-button:hover,
+.whatsapp-button:hover {
+    background-color: var(--color-dark);
+    color: white;
+}
+
+/* 11. FOOTER */
+
+.footer-section {
+    padding: 45px 20px;
+    background-color: var(--color-dark);
+    color: var(--color-cream);
+    text-align: center;
+}
+
+.footer-title {
+    font-family: var(--font-heading);
+    font-size: 29px;
+    margin-bottom: 12px;
+}
+
+.footer-message {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.footer-family {
+    color: var(--color-gold);
+    font-family: var(--font-heading);
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+/* 12. ANIMATIONS */
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.9s ease forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 13. SMALL MOBILE SCREENS */
+
+@media (max-width: 360px) {
+
+    :root {
+        --section-spacing: 48px;
+    }
+
+    .hero-section {
+        padding: 40px 15px;
+    }
+
+    .hero-title {
+        font-size: 34px;
+    }
+
+    .hero-image-wrapper {
+        width: 82%;
+    }
+
+    .countdown {
+        gap: 7px;
+    }
+
+    .countdown-box {
+        width: 66px;
+        min-width: 0;
+        min-height: 85px;
+        padding: 12px 5px;
+    }
+
+    .countdown-number {
+        font-size: 29px;
+    }
+
+    .countdown-label {
+        font-size: 8px;
+        letter-spacing: 1px;
+        margin-top: 9px;
+    }
+
+    .invitation-card {
+        padding: 28px 16px;
+    }
+
+    .gallery-grid {
+        gap: 8px;
+    }
+}
+
+/* 14. TABLETS */
+
+@media (min-width: 600px) {
+
+    :root {
+        --section-spacing: 85px;
+    }
+
+    .hero-section {
+        padding: 70px 30px;
+    }
+
+    .hero-image-wrapper {
+        width: 280px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .invitation-card {
+        padding: 50px 40px;
+    }
+}
+
+/* 15. DESKTOP */
+
+@media (min-width: 992px) {
+
+    :root {
+        --section-spacing: 100px;
+    }
+
+    .hero-section {
+        min-height: 100vh;
+    }
+
+    .hero-image-wrapper {
+        width: 300px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+/* 16. ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* 17. STICKY NAVIGATION */
+
+.main-navigation {
+    position: fixed;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: fit-content;
+    max-width: calc(100% - 30px);
+    margin: 0;
+    padding: 12px 40px;
+
+    background: rgba(255, 250, 242, 0.65);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50px;
+
+    box-shadow: 0 8px 30px rgba(89, 67, 47, 0.10);
+
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(24px, 5vw, 48px);
+}
+
+.nav-links a {
+    position: relative;
+    display: inline-block;
+    padding: 8px 0;
+
+    font-family: var(--font-heading);
+    font-size: 17px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+
+    color: var(--color-dark);
+    white-space: nowrap;
+
+    transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 2px;
+
+    width: 0;
+    height: 1px;
+
+    background-color: var(--color-primary);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--color-primary);
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* MOBILE NAVIGATION */
+
+@media (max-width: 600px) {
+    .main-navigation {
+        padding: 12px 28px;
+    }
+
+    .nav-links {
+        gap: clamp(20px, 6vw, 32px);
+    }
+
+    .nav-links a {
+        font-size: 15px;
+    }
+}
+
+/* SMALL MOBILE NAVIGATION */
+
+@media (max-width: 360px) {
+    .main-navigation {
+        padding: 10px 16px;
+    }
+
+    .nav-links {
+        gap: 17px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .main-navigation {
+        padding: 12px 28px;
+    }
+}
+
+@media (max-width: 360px) {
+    .main-navigation {
+        padding: 10px 16px;
+    }
+}
+
+
+.hero-wrapper {
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(214, 180, 119, 0.17),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at bottom right,
+            rgba(244, 226, 213, 0.8),
+            transparent 40%
+        ),
+        var(--color-background);
+}
+
+.hero-section {
+    background: transparent;
+}
+
+@media (max-width: 600px) {
+    .nav-links a {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 360px) {
+    .nav-links a {
+        font-size: 12px;
+    }
+}
+
+/* Desktop */
+.hero-section {
+    padding-top: 100px;
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+    .hero-section {
+        padding-top: 110px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .hero-section {
+        padding-top: 120px;
+    }
+}
+
+/* Very small screens */
+@media (max-width: 360px) {
+    .hero-section {
+        padding-top: 130px;
+    }
+}
+
+/* =========================================
+   FULL SCREEN PARTY CELEBRATION
+========================================= */
+
+.celebration-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.confetti-piece {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+
+    width: 10px;
+    height: 18px;
+
+    opacity: 0;
+
+    animation: party-blast var(--duration) ease-out var(--delay) forwards;
+}
+
+.confetti-circle {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+@keyframes party-blast {
+
+    0% {
+        opacity: 0;
+        transform: translate(0, 0) rotate(0deg);
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    35% {
+        opacity: 1;
+        transform: translate(var(--x), var(--y)) rotate(360deg);
+    }
+
+    100% {
+        opacity: 0;
+        transform:
+            translate(
+                calc(var(--x) + 40px),
+                calc(var(--y) + var(--fall))
+            )
+            rotate(var(--spin));
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .confetti-piece {
+        animation-duration: 1s;
+    }
+}
+
+/* CELEBRATION MESSAGE ANIMATION */
+
+.celebration-message {
+    margin-top: 25px;
+    text-align: center;
+
+    color: var(--color-primary);
+    font-family: var(--font-heading);
+    font-size: clamp(24px, 4vw, 38px);
+    font-weight: 600;
+
+    opacity: 0;
+    animation: celebration-entrance 1.2s ease-out forwards,
+               celebration-glow 2s ease-in-out 1.2s infinite alternate;
+}
+
+@keyframes celebration-entrance {
+    0% {
+        opacity: 0;
+        transform: translateY(25px) scale(0.85);
+    }
+
+    60% {
+        opacity: 1;
+        transform: translateY(-5px) scale(1.06);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes celebration-glow {
+    from {
+        text-shadow: 0 0 3px rgba(214, 180, 119, 0.2);
+    }
+
+    to {
+        text-shadow:
+            0 0 8px rgba(214, 180, 119, 0.5),
+            0 0 18px rgba(214, 180, 119, 0.3);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .celebration-message {
+        animation: none;
+        opacity: 1;
+    }
+}
+
+
+/* VENUE GOOGLE MAP */
+
+.venue-map-wrapper {
+    width: 100%;
+    max-width: 850px;
+    margin: 35px auto;
+    overflow: hidden;
+    border-radius: 16px;
+    border: 1px solid rgba(154, 112, 64, 0.2);
+    box-shadow: 0 8px 25px rgba(89, 67, 47, 0.10);
+}
+
+.venue-map-wrapper iframe {
+    display: block;
+    width: 100%;
+    height: 350px;
+    border: 0;
+}
+
+@media (max-width: 600px) {
+    .venue-map-wrapper iframe {
+        height: 280px;
+    }
+}
