@@ -25,6 +25,7 @@ async function initializeApp() {
 
     applyTheme();
     renderInvitation();
+    initializeScrollAnimations();
     initializeCountdown();
   } catch (error) {
     console.error("Application initialization failed:", error);
@@ -422,12 +423,15 @@ src="https://www.google.com/maps?q=${encodeURIComponent(venue.address)}&output=e
             : ""
         }
 
-
         <!-- FOOTER SECTION -->
 
         <footer class="footer-section">
 
-            <div class="section-container">
+            <div class="section-container closing-message">
+
+                <p class="closing-eyebrow">
+                    WITH LOVE & BLESSINGS
+                </p>
 
                 <h2 class="footer-title">
                     ${escapeHTML(footer.heading)}
@@ -437,18 +441,21 @@ src="https://www.google.com/maps?q=${encodeURIComponent(venue.address)}&output=e
                     ${escapeHTML(footer.message)}
                 </p>
 
+                <p class="closing-with-love">
+                    With Love,
+                </p>
+
                 <h3 class="footer-family">
                     ${escapeHTML(footer.familyName)}
                 </h3>
 
-                <p class="mt-4 small">
+                <p class="closing-footer">
                     ${escapeHTML(footer.copyright)}
                 </p>
 
             </div>
 
         </footer>
-
     `;
 }
 
@@ -664,4 +671,39 @@ function getWhatsAppLink() {
   const message = encodeURIComponent(contact.whatsappMessage);
 
   return `https://wa.me/${number}?text=${message}`;
+}
+
+
+
+/* 11. SUBTLE SCROLL REVEAL ANIMATIONS */
+
+function initializeScrollAnimations() {
+  const elements = document.querySelectorAll(
+    ".section-container"
+  );
+
+  // Show everything if browser does not support IntersectionObserver
+  if (!("IntersectionObserver" in window)) {
+    return;
+  }
+
+  const observer = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    {
+      threshold: 0.12,
+      rootMargin: "0px 0px -40px 0px"
+    }
+  );
+
+  elements.forEach((element) => {
+    element.classList.add("reveal-on-scroll");
+    observer.observe(element);
+  });
 }
